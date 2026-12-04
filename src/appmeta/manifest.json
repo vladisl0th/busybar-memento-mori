@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "app.vladisl0th.memento_mori",
+  "name": "Memento Mori",
+  "version": "1.1.0",
+  "api_version": "27.12.0",
+  "description": "Memento mori: the days you have left, your life as a gradient bar or a calendar of years, and the share of it lived, live to the second. Once a day, press Start to take the day away with fire, sand, wind or water. Wheel: switch views. Back: exit.",
+  "author": "vladisl0th",
+  "heap_size_kib": 256
+}

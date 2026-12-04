@@ -1,0 +1,224 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "birth_year": {
+      "type": "integer",
+      "label": "Birth year",
+      "default": 2000,
+      "min": 1900,
+      "max": 2100
+    },
+    "birth_month": {
+      "type": "enum",
+      "label": "Birth month",
+      "default": "1",
+      "options": [
+        {
+          "value": "1",
+          "label": "January"
+        },
+        {
+          "value": "2",
+          "label": "February"
+        },
+        {
+          "value": "3",
+          "label": "March"
+        },
+        {
+          "value": "4",
+          "label": "April"
+        },
+        {
+          "value": "5",
+          "label": "May"
+        },
+        {
+          "value": "6",
+          "label": "June"
+        },
+        {
+          "value": "7",
+          "label": "July"
+        },
+        {
+          "value": "8",
+          "label": "August"
+        },
+        {
+          "value": "9",
+          "label": "September"
+        },
+        {
+          "value": "10",
+          "label": "October"
+        },
+        {
+          "value": "11",
+          "label": "November"
+        },
+        {
+          "value": "12",
+          "label": "December"
+        }
+      ]
+    },
+    "birth_day": {
+      "type": "integer",
+      "label": "Birth day",
+      "default": 1,
+      "min": 1,
+      "max": 31
+    },
+    "life_expectancy": {
+      "type": "integer",
+      "label": "Life expectancy",
+      "description": "Years you expect to live. The global average is about 73.",
+      "default": 73,
+      "min": 1,
+      "max": 120
+    },
+    "layout": {
+      "type": "group",
+      "label": "Layout",
+      "fields": {
+        "front_style": {
+          "type": "enum",
+          "label": "Front screen",
+          "description": "How the front screen shows your life so far next to the number.",
+          "default": "bar",
+          "options": [
+            {
+              "value": "bar",
+              "label": "Progress bar"
+            },
+            {
+              "value": "calendar",
+              "label": "Calendar of years"
+            }
+          ]
+        },
+        "back_screen": {
+          "type": "enum",
+          "label": "Back screen",
+          "default": "quotes",
+          "options": [
+            {
+              "value": "quotes",
+              "label": "Quote of the day"
+            },
+            {
+              "value": "mirror",
+              "label": "Same as front"
+            }
+          ]
+        },
+        "effect": {
+          "type": "enum",
+          "label": "Effect",
+          "description": "What takes the day away when you press Start.",
+          "default": "daily",
+          "options": [
+            {
+              "value": "daily",
+              "label": "A different one each day"
+            },
+            {
+              "value": "fire",
+              "label": "Fire"
+            },
+            {
+              "value": "sand",
+              "label": "Sand"
+            },
+            {
+              "value": "wind",
+              "label": "Wind"
+            },
+            {
+              "value": "water",
+              "label": "Water vortex"
+            }
+          ]
+        },
+        "transition": {
+          "type": "enum",
+          "label": "New digits",
+          "description": "How the new count appears once the effect has taken the day away.",
+          "default": "fade",
+          "options": [
+            {
+              "value": "fade",
+              "label": "Fade in after the effect"
+            },
+            {
+              "value": "seamless",
+              "label": "Seamless, under the effect"
+            }
+          ]
+        },
+        "lived_decimals": {
+          "type": "enum",
+          "label": "% lived decimals",
+          "description": "Decimal places of the share of life lived. Past three, the extra ones are small and tick live; the more there are, the smaller the digits. Times are for an 80-year life.",
+          "default": "8",
+          "options": [
+            {
+              "value": "3",
+              "label": "3: moves every 7 hours"
+            },
+            {
+              "value": "4",
+              "label": "4: every 42 minutes"
+            },
+            {
+              "value": "5",
+              "label": "5: every 4 minutes"
+            },
+            {
+              "value": "6",
+              "label": "6: every 25 seconds"
+            },
+            {
+              "value": "7",
+              "label": "7: every 2.5 seconds"
+            },
+            {
+              "value": "8",
+              "label": "8: every quarter second"
+            },
+            {
+              "value": "9",
+              "label": "9: smaller, steps of 25 ms"
+            },
+            {
+              "value": "10",
+              "label": "10: smallest, steps of 2.5 ms"
+            }
+          ]
+        },
+        "demo": {
+          "type": "enum",
+          "label": "Demo",
+          "description": "Show every effect in turn on a made-up life: until you set your birth date, always (to show the app off; only Back works), or never.",
+          "default": "auto",
+          "options": [
+            {
+              "value": "auto",
+              "label": "Until the birth date is set"
+            },
+            {
+              "value": "on",
+              "label": "Always"
+            },
+            {
+              "value": "off",
+              "label": "Off"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
