@@ -67,7 +67,7 @@ The bar under the number is your whole life, from green at birth to red at the e
 The back screen shows a memento mori quote of the day, from Seneca, Marcus Aurelius, Epictetus, Horace and others.
 It can mirror the front instead.
 
-<img src="docs/back.png" width="480" alt="Back screen: Pale Death knocks with impartial foot at the hovels of the poor and the towers of kings. Horace">
+<img src="docs/back.png" width="640" alt="Back screen: Pale Death knocks with impartial foot at the hovels of the poor and the towers of kings. Horace">
 
 ## Controls
 
