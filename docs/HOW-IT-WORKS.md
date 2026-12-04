@@ -388,6 +388,26 @@ seconds.
 - **Encoding.** Each frame is a key frame, its BGRA pixels run-length encoded in 4-byte blocks where that is smaller
   (n < 128 repeats one block, 0x80 | n copies n).
 
+## Further reading
+
+The ideas underneath, on Wikipedia:
+- [The Lorenz system](https://en.wikipedia.org/wiki/Lorenz_system) and [chaos theory](https://en.wikipedia.org/wiki/Chaos_theory): what stirs every effect, so no two days
+  look the same.
+- [The Navier–Stokes equations](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations): the fire's gas and the wind, with
+  [Kelvin–Helmholtz waves](https://en.wikipedia.org/wiki/Kelvin%E2%80%93Helmholtz_instability) rolling up in the wind's shear, and a
+  [flashover](https://en.wikipedia.org/wiki/Flashover) in the fire.
+- [The Euler–Lagrange equations](https://en.wikipedia.org/wiki/Euler%E2%80%93Lagrange_equation): the leaves, twigs, pebbles, snow, embers and
+  bubbles carried by the flow.
+- [Falling-sand automata](https://en.wikipedia.org/wiki/Falling-sand_game), a kind of [cellular automaton](https://en.wikipedia.org/wiki/Cellular_automaton), with
+  [projectile motion](https://en.wikipedia.org/wiki/Projectile_motion) for the grains in flight: the sand.
+- [Particle-in-cell methods](https://en.wikipedia.org/wiki/Particle-in-cell), of which FLIP is one, and the [dam break](https://en.wikipedia.org/wiki/Dam_break): the
+  water.
+
+And, from 3Blue1Brown:
+- [Differential equations, a tourist's guide](https://www.3blue1brown.com/lessons/differential-equations): systems
+  like Lorenz's, and why such motion can be chaotic.
+- [Divergence and curl](https://www.3blue1brown.com/lessons/divergence-and-curl): the language of fluid flow.
+
 ## Notes for developers
 
 Raise `heap_size_kib` if the app runs out of memory. Running out shows "App crashed, Restart device", and the bar then
